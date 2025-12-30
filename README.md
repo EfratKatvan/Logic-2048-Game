@@ -1,0 +1,1 @@
+An interactive, logic-based puzzle game inspired by the classic 2048. This project is a complete demonstration of front-end development, featuring complex state management and a multi-page user experience.
