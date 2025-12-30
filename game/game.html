@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+<body>
+   
+<div class="main">
+    <audio id="move" src="./audio/button-3.wav" preload="auto"></audio>
+    <h1>ברוך/ה הבא/ה, <span class="userName"></span></h1>
+        <DIV class="points">
+            <div class="score currentName">score<div class="current"></div></div>
+            <div class="score bestName">best<div class="best"></div></div>
+        </DIV>
+        <div class="board"></div>
+        
+</div>
+<div id="winMessage">
+    <h1>🎉 Winner! 🎉</h1>
+    <p>You reached <p class="reach"></p></p>
+    <button onclick="continueGame()">Continue</button>
+    <button onclick="restartGame()">Restart</button>
+</div>
+<div id="failMessage">
+    <h1> Game Over! 🥴</h1>
+    <p> try again </p>
+    <button onclick="restartGame()">Restart</button>
+</div>
+
+    <script src="game.js"></script>
+</body>
+</html>

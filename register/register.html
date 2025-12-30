@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>הרשמה למשחק 2048</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+<body>
+    <div class="container">
+        <h1>WELCOME</h1>
+        <div class="btn-group">
+            <button id="regist">הרשמה</button>
+            <button id="login">התחברות</button>
+        </div>   
+        <div class="form-container">
+            <form id="registerForm">
+                <h2>הרשמה</h2>
+                <input type="text" id="regUsername" placeholder="שם משתמש" required>
+                <input type="text" placeholder="שם פרטי" id="firstName" required>
+                <input type="text" placeholder="שם משפחה" id="lastName" required>
+                <input type="password" id="regPassword" placeholder="סיסמה" required>        
+                <button type="submit">הירשם</button>
+            </form>            
+            <form id="loginForm" class="hidden">
+                <h2>התחברות</h2>
+                <input type="text" id="loginUsername" placeholder="שם משתמש" required>
+                <input type="text" placeholder="שם פרטי" id="firstName" required>
+                <input type="text" placeholder="שם משפחה" id="lastName" required>
+                <input type="password" id="loginPassword" placeholder="סיסמה" required>         
+                <button type="submit">התחבר</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="register.js"></script>
+</body>
+</html>
